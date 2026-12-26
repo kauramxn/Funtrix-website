@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://kauramxn.github.io/Funtrix-website/</loc>
-  </url>
+<url><loc>https://kauramxn.github.io/Funtrix-website/</loc></url>
+<url><loc>https://kauramxn.github.io/Funtrix-website/index.html</loc></url>
+<url><loc>https://kauramxn.github.io/Funtrix-website/collections.html</loc></url>
+<url><loc>https://kauramxn.github.io/Funtrix-website/about.html</loc></url>
+<url><loc>https://kauramxn.github.io/Funtrix-website/contact.html</loc></url>
+<url><loc>https://kauramxn.github.io/Funtrix-website/faq.html</loc></url>
+<url><loc>https://kauramxn.github.io/Funtrix-website/track-order.html</loc></url>
+<url><loc>https://kauramxn.github.io/Funtrix-website/bulk-order.html</loc></url>
 </urlset>
